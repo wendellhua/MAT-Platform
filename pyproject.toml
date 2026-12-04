@@ -1,0 +1,51 @@
+[project]
+name = "mat-platform-workspace"
+version = "0.4.3"
+description = "MAT-Platform Mobile Intelligent UI Automation Testing Platform (Windows + Android)"
+requires-python = ">=3.11"
+dependencies = [
+    "mat-shared",
+    "mat-server",
+    "mat-worker",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.8.0",
+    "mypy>=1.13.0",
+    "httpx>=0.28.0",
+    "pytest-cov>=7.1.0",
+]
+
+[tool.uv.workspace]
+members = ["shared", "server", "worker"]
+
+[tool.uv.sources]
+mat-shared = { workspace = true }
+mat-server = { workspace = true }
+mat-worker = { workspace = true }
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["shared/src", "server/src", "worker/src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "device: tests requiring a real Android device or AVD connected via adb",
+    "llm: tests calling live LLM endpoints",
+]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = true

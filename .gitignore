@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.local
+*.secret
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+*.egg-info/
+dist/
+build/
+
+# Node / Web
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+
+# Local runtime data
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Android Demo App build outputs
+demo-app/.gradle/
+demo-app/build/
+demo-app/app/build/
+demo-app/local.properties
+demo-app/.idea/

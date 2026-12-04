@@ -1,0 +1,111 @@
+:root {
+  /* Surface & Canvas */
+  --bg-canvas: #f5f7fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-muted: #f1f5f9;
+  --bg-hover: #f3f6fb;
+  --bg-selected: #eff8f7;
+
+  /* Sidebar Dark Slate */
+  --nav-bg: #0f172a;
+  --nav-surface: #182338;
+  --nav-hover: rgba(255, 255, 255, 0.06);
+  --nav-active-bg: rgba(20, 184, 166, 0.16);
+  --nav-active-ink: #5eead4;
+  --nav-ink: #cbd5e1;
+  --nav-muted: #64748b;
+  --nav-border: rgba(148, 163, 184, 0.14);
+
+  /* Typography */
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-tertiary: #64748b;
+  --ink-faint: #94a3b8;
+
+  /* Borders */
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --border-subtle: #edf2f7;
+
+  /* Brand Accent - Precision Teal */
+  --brand: #0d7a72;
+  --brand-hover: #0a635d;
+  --brand-soft: #e6f6f4;
+  --brand-border: #a7dfd9;
+
+  /* Semantic Status Tokens */
+  --pass: #057a55;
+  --pass-bg: #ecfdf5;
+  --pass-border: #a7f3d0;
+
+  --fail: #c81e1e;
+  --fail-bg: #fef2f2;
+  --fail-border: #fecaca;
+
+  --healed: #b45309;
+  --healed-bg: #fffbeb;
+  --healed-border: #fde68a;
+
+  --run: #1d4ed8;
+  --run-bg: #eff6ff;
+  --run-border: #bfdbfe;
+
+  --debug: #0f766e;
+  --debug-bg: #f0fdfa;
+  --debug-border: #99f6e4;
+
+  --block: #6d28d9;
+  --block-bg: #f5f3ff;
+  --block-border: #ddd6fe;
+
+  --skip: #475569;
+  --skip-bg: #f1f5f9;
+  --skip-border: #cbd5e1;
+
+  --err: #c2410c;
+  --err-bg: #fff7ed;
+  --err-border: #fed7aa;
+
+  /* Terminal / Code */
+  --code-bg: #0f172a;
+  --code-surface: #1e293b;
+  --code-ink: #e2e8f0;
+  --code-muted: #94a3b8;
+
+  /* Layout & Shadows */
+  --sidebar-w: 236px;
+  --topbar-h: 56px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.10);
+  --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.18);
+
+  --font-sans: "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: 0.45; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+code, pre, .mono { font-family: var(--font-mono); }
+.num { font-variant-numeric: tabular-nums; }
+h1, h2, h3, h4, p { margin: 0; }
+a { color: var(--brand); text-decoration: none; }
+a:hover { text-decoration: underline; }

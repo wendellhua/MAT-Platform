@@ -1,0 +1,91 @@
+{
+  "device_info": {
+    "serial": "fake-device-001",
+    "platform": "ANDROID",
+    "driver_type": "FAKE",
+    "connection_type": "EMULATOR",
+    "model": "Pixel 6 Fake",
+    "os_version": "Android 14",
+    "api_level": 34,
+    "resolution": "1080x2400",
+    "screen_width": 1080,
+    "screen_height": 2400,
+    "abi": "x86_64",
+    "battery": 100,
+    "current_ime": "com.fake/.DefaultIME",
+    "capabilities": ["HIERARCHY", "CLEAR_DATA", "GRANT_PERMISSION", "ACTIVITY_NAME", "TOAST", "LOGCAT"]
+  },
+  "initial_state": "home",
+  "installed_apps": ["com.matplatform.demo"],
+  "states": {
+    "home": {
+      "package": "com.matplatform.demo",
+      "activity": ".MainActivity",
+      "pid": 2411,
+      "screenshot_b64": "/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=",
+      "hierarchy": {
+        "cls": "android.widget.FrameLayout",
+        "bounds": {"x1": 0, "y1": 0, "x2": 1080, "y2": 2400},
+        "depth": 0,
+        "children": [
+          {
+            "id": "com.matplatform.demo:id/search_bar",
+            "text": "搜索商品",
+            "cls": "android.widget.EditText",
+            "bounds": {"x1": 80, "y1": 240, "x2": 960, "y2": 360},
+            "clickable": true,
+            "editable": true,
+            "depth": 1,
+            "index_path": "0.0"
+          },
+          {
+            "id": "com.matplatform.demo:id/nav_home",
+            "text": "首页",
+            "cls": "android.widget.TextView",
+            "bounds": {"x1": 0, "y1": 2200, "x2": 360, "y2": 2380},
+            "clickable": true,
+            "selected": true,
+            "depth": 1,
+            "index_path": "0.1"
+          }
+        ]
+      }
+    },
+    "search_result": {
+      "package": "com.matplatform.demo",
+      "activity": ".SearchActivity",
+      "pid": 2411,
+      "screenshot_b64": "/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=",
+      "hierarchy": {
+        "cls": "android.widget.FrameLayout",
+        "bounds": {"x1": 0, "y1": 0, "x2": 1080, "y2": 2400},
+        "depth": 0,
+        "children": [
+          {
+            "id": "com.matplatform.demo:id/result_list",
+            "text": "头戴式降噪耳机 Pro",
+            "cls": "androidx.recyclerview.widget.RecyclerView",
+            "bounds": {"x1": 40, "y1": 400, "x2": 1040, "y2": 2000},
+            "scrollable": true,
+            "depth": 1,
+            "index_path": "0.0"
+          }
+        ]
+      }
+    }
+  },
+  "transitions": [
+    {
+      "from": "home",
+      "action": "tap",
+      "rect": [80, 240, 960, 360],
+      "to": "search_result"
+    },
+    {
+      "from": "search_result",
+      "action": "press_key",
+      "key": "BACK",
+      "to": "home"
+    }
+  ]
+}

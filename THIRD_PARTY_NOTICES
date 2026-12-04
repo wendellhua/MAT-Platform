@@ -1,0 +1,14 @@
+MAT-Platform Third-Party Notices
+================================
+
+This project depends on or references mechanisms from the following permissively licensed open-source projects (MIT / Apache-2.0 / BSD). No GPL/AGPL code is copied or linked.
+
+1. uiautomator2 (MIT License) - Android UI automation client
+2. adbutils (MIT License) - Pure Python adb socket client
+3. FastAPI / Pydantic / SQLAlchemy / Alembic / httpx / PyJWT / bcrypt / cryptography / Jinja2 / APScheduler / aiosmtplib (MIT / BSD / Apache-2.0)
+4. Pillow / OpenCV / ImageHash / RapidOCR / NetworkX (HPND / Apache-2.0 / BSD-2-Clause / BSD-3-Clause)
+5. Vue 3 / Element Plus / Pinia / Vue Router / Vue Flow / Monaco Editor / ECharts / vuedraggable (MIT / Apache-2.0)
+6. Design inspirations (clean-room implementations following PRD 11.3):
+   - DroidBot (MIT): multiset state fingerprint & UTG navigation concepts
+   - AppAgent (MIT): Set-of-Mark filtering and hybrid grid fallback concepts
+   - Midscene.js (MIT): deterministic replay & non-cached AI assert principles
